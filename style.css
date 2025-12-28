@@ -1,0 +1,127 @@
+/* General Reset */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Body */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f1f3f4, #e8f0fe);
+  color: #333;
+  transition: background 0.5s ease;
+}
+
+/* Header */
+header {
+  background: #1a73e8;
+  color: white;
+  padding: 15px 30px;
+  font-size: 22px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+header:hover {
+  background: #155ab6;
+  transform: translateY(-3px);
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #1a73e8;
+  color: white;
+  text-decoration: none;
+  margin: 10px 5px;
+  border-radius: 8px;
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #155ab6;
+  transform: scale(1.05);
+  box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+}
+
+/* Card */
+.card {
+  width: 320px;
+  margin: 80px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 15px 25px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 30px rgba(0,0,0,0.15);
+}
+
+/* Container */
+.container {
+  padding: 20px;
+  animation: fadeInUp 1s ease forwards;
+}
+
+/* Form Inputs */
+input, select, button {
+  width: 100%;
+  margin: 10px 0;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+input:focus, select:focus {
+  border-color: #e8c91a;
+  box-shadow: 0 0 8px rgba(101, 235, 67, 0.3);
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+/* Posts */
+.post {
+  background: white;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.post:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+}
+
+/* Smooth page fade-in */
+body {
+  opacity: 0;
+  animation: fadeIn 0.8s forwards;
+}
+body { font-family: Arial; background:#f1f3f4; }
+
+.btn.guest {
+  background: #34a853; /* green */
+}
+.btn.guest:hover {
+  background: #0c7c36;
+}

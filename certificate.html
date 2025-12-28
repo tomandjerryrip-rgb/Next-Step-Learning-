@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Certificate</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="card">
+  <h2>🎓 Certificate of Completion</h2>
+
+  <input type="text" id="studentName" placeholder="Enter Your Name">
+  <input type="text" id="courseName" value="Web Development">
+
+  <button onclick="downloadCertificate()">Download Certificate (PDF)</button>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script>
+function downloadCertificate() {
+  const { jsPDF } = window.jspdf;
+  const doc = new jsPDF();
+
+  let name = document.getElementById("studentName").value;
+  let course = document.getElementById("courseName").value;
+  let score = localStorage.getItem("quizScore");
+
+  if (name === "") {
+    alert("Enter your name");
+    return;
+  }
+
+  doc.setFontSize(22);
+  doc.text("Certificate of Completion", 50, 40);
+
+  doc.setFontSize(14);
+  doc.text("This is to certify that", 70, 70);
+  doc.setFontSize(18);
+  doc.text(name, 80, 90);
+
+  doc.setFontSize(14);
+  doc.text("has successfully completed the course", 40, 110);
+  doc.setFontSize(16);
+  doc.text(course, 80, 130);
+
+  doc.setFontSize(14);
+  doc.text("Score: " + score + "/3", 85, 150);
+
+  doc.save("certificate.pdf");
+}
+</script>
+
+</body>
+</html>
+<!DOCTYPE html><html><head><title>Certificate</title></head><body>Certificate Page</body></html>
